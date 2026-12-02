@@ -1,0 +1,35 @@
+<settings>
+
+<servers>
+  <server>
+    <id>nextwork-devops-domain-cicd-repo</id>
+    <username>aws</username>
+    <password>${env.CODEARTIFACT_AUTH_TOKEN}</password>
+  </server>
+</servers>
+
+<profiles>
+  <profile>
+    <id>nextwork-devops-domain-cicd-repo</id>
+    <activation>
+      <activeByDefault>true</activeByDefault>
+    </activation>
+    <repositories>
+      <repository>
+        <id>nextwork-devops-domain-cicd-repo</id>
+        <url>https://nextwork-devops-domain-225989377412.d.codeartifact.ap-southeast-2.amazonaws.com/maven/cicd-repo/</url>
+      </repository>
+    </repositories>
+  </profile>
+</profiles>
+
+<mirrors>
+  <mirror>
+    <id>nextwork-devops-domain-cicd-repo</id>
+    <name>nextwork-devops-domain-cicd-repo</name>
+    <url>https://nextwork-devops-domain-225989377412.d.codeartifact.ap-southeast-2.amazonaws.com/maven/cicd-repo/</url>
+    <mirrorOf>*</mirrorOf>
+  </mirror>
+</mirrors>
+
+</settings>
