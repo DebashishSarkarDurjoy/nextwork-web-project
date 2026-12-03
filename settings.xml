@@ -2,7 +2,7 @@
 
 <servers>
   <server>
-    <id>nextwork-devops-domain-cicd-repo</id>
+    <id>nextwork-devops-domain-nextwork-devops-cicd-repository</id>
     <username>aws</username>
     <password>${env.CODEARTIFACT_AUTH_TOKEN}</password>
   </server>
@@ -10,14 +10,14 @@
 
 <profiles>
   <profile>
-    <id>nextwork-devops-domain-cicd-repo</id>
+    <id>nextwork-devops-domain-nextwork-devops-cicd-repository</id>
     <activation>
       <activeByDefault>true</activeByDefault>
     </activation>
     <repositories>
       <repository>
-        <id>nextwork-devops-domain-cicd-repo</id>
-        <url>https://nextwork-devops-domain-225989377412.d.codeartifact.ap-southeast-2.amazonaws.com/maven/cicd-repo/</url>
+        <id>nextwork-devops-domain-nextwork-devops-cicd-repository</id>
+        <url>https://nextwork-devops-domain-225989377412.d.codeartifact.ap-southeast-2.amazonaws.com/maven/nextwork-devops-cicd-repository/</url>
       </repository>
     </repositories>
   </profile>
@@ -25,9 +25,9 @@
 
 <mirrors>
   <mirror>
-    <id>nextwork-devops-domain-cicd-repo</id>
-    <name>nextwork-devops-domain-cicd-repo</name>
-    <url>https://nextwork-devops-domain-225989377412.d.codeartifact.ap-southeast-2.amazonaws.com/maven/cicd-repo/</url>
+    <id>nextwork-devops-domain-nextwork-devops-cicd-repository</id>
+    <name>nextwork-devops-domain-nextwork-devops-cicd-repository</name>
+    <url>https://nextwork-devops-domain-225989377412.d.codeartifact.ap-southeast-2.amazonaws.com/maven/nextwork-devops-cicd-repository/</url>
     <mirrorOf>*</mirrorOf>
   </mirror>
 </mirrors>
